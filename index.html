@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#30251f">
+  <meta name="description" content="İki kişilik küçük bir yolculuk. DESTINATION: US">
+  <title>DESTINATION: US — Our Little Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Başa dön"><span class="brand-mark">✳</span> DESTINATION: US</a>
+      <span class="top-note">A JOURNEY FOR TWO</span>
+    </header>
+
+    <section class="screen hero active" id="welcome">
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="horizon"></div>
+        <div class="plane">✈</div>
+        <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">BOARDING PASS <span>•</span> 001 / 005</p>
+        <h1>Some journeys<br>feel like <em>home.</em></h1>
+        <p class="intro">Bazı yolculuklar bir şehirde başlar. Bazıları ise bir insanla... Bu yolculuğun rotasını bulmaya hazır mısın?</p>
+        <div class="ticket">
+          <div><span class="ticket-label">PASSENGER</span><strong>YOU & ME</strong></div>
+          <div class="ticket-route"><span>FROM</span><b>US</b><span class="route-line">✈ ───── ✈</span><span>TO</span><b>EVERYWHERE</b></div>
+          <div class="ticket-stamp">♡</div>
+        </div>
+        <button class="primary-btn" id="startBtn">START OUR JOURNEY <span>→</span></button>
+        <p class="micro">ONE HEART · FIVE STOPS · INFINITE MEMORIES</p>
+      </div>
+    </section>
+
+    <section class="screen quiz" id="quiz" aria-live="polite">
+      <div class="journey-head">
+        <div><p class="eyebrow" id="stopNumber">STOP 01 / 05</p><h2 id="stopTitle">THE BEGINNING</h2></div>
+        <div class="stamp-small">♡ <span>US</span></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="question-card">
+        <div class="question-top"><span class="mini-plane">✈</span><span id="questionCategory">A LITTLE MEMORY</span><span class="question-dots">•••</span></div>
+        <h3 id="questionText"></h3>
+        <div class="answers" id="answers"></div>
+        <div class="feedback" id="feedback" role="status"></div>
+        <button class="next-btn" id="nextBtn" disabled>DEVAM ET <span>→</span></button>
+      </div>
+      <div class="quiz-footer"><span>DESTINATION: US</span><span id="progressText">01 / 05</span></div>
+    </section>
+
+    <section class="screen finale" id="finale">
+      <div class="finale-sky"><span>✦</span><span>✧</span><span>♡</span></div>
+      <p class="eyebrow">ARRIVED AT OUR DESTINATION</p>
+      <h2>Everywhere,<br><em>with you.</em></h2>
+      <p class="finale-lead">Biletin hazır. Asıl güzel yolculuk şimdi başlıyor.</p>
+      <div class="letter">
+        <div class="letter-top"><span>MY DEAREST</span><span>♡</span></div>
+        <p class="letter-text">Sevgiliimmm,</p>
+        <p>Seni çooook ama çok seviyorum! Karşıma çıktığın için çok şanslıyım. Birlikte güldüğümüz, küçücük şeyleri bile güzelleştirdiğimiz ve kendimizi evimizde hissettiğimiz bütün anlar benim için çok kıymetli.</p>
+        <p>Seninle gidilecek şehirlerin, keşfedilecek sokakların ve biriktirilecek daha nice anının hayalini kuruyorum. Çünkü benim için mesele varacağımız yer değil; yolun kiminle paylaşıldığı.</p>
+        <p class="letter-sign">Hadi bunu da anlat, buna da love bombing desinler bakiiiim. &lt;3</p>
+        <p class="signature">Seni çok seven biri <span>♥</span></p>
+        <div class="postmark">ALWAYS<br>TOGETHER</div>
+      </div>
+      <button class="primary-btn replay-btn" id="replayBtn">JOURNEY'İ TEKRAR YAŞA <span>↻</span></button>
+      <p class="micro">NO FINAL DESTINATION WHEN I'M WITH YOU</p>
+    </section>
+
+    <footer class="site-footer">MADE WITH <span>♥</span> · JUST FOR YOU TWO</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
